@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TASK A1 (1 pt): Add Tailwind Play CDN in <head> -->
+    <!-- Hint: <script src="...tailwindcss..."></script> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Random User (GET)</title>
+  </head>
+
+  <body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+    <!-- TASK A1 (2 pts): Create a centered card layout -->
+    <!-- Requirements:
+      - Title: Random User (GET)
+      - Button: Load user (id="btnLoad")
+      - Status text area (id="status")
+      - Result area (id="result") hidden at first (use class "hidden")
+      - Use at least 6 Tailwind utility classes (layout + spacing + typography)
+    -->
+
+    <!-- Your UI here -->
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+      <h1 class="text-3xl font-bold mb-6 text-gray-800">Random User (GET)</h1>
+
+      <button
+        id="btnLoad"
+        class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded transition duration-200 disabled:opacity-50 disabled:cursor-not-allowed mb-4"
+      >
+        Load user
+      </button>
+
+      <button
+        id="btnClear"
+        class="bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-4 rounded transition duration-200"
+      >
+        Clear
+      </button>
+
+      <p id="status" class="text-gray-600 mb-4 h-6"></p>
+
+      <div
+        id="result"
+        class="hidden flex flex-col items-center bg-gray-50 p-4 rounded-lg border border-gray-200"
+      ></div>
+    </div>
+
+    <!-- TASK A1 (1 pt): Link get/app.js (use defer) -->
+    <!-- Hint: <script src="./app.js" defer></script> -->
+    <script src="./app.js" defer></script>
+  </body>
+</html>
